@@ -4,7 +4,7 @@ Substituir "disponível" pelo número do grupo, ex: G27.
 
 ## Segunda, 20/Fev
 * 14h-15h: disponível
-* 15h-16h: disponível
+* 15h-16h: LI51N/G13
 * 16h-17h: disponível
 * 17h-18h: disponível
 
