@@ -13,5 +13,5 @@ Substituir "disponível" pelo número do grupo, ex: G27.
 * 11h-12h: disponível
 * 15h-16h: LI51D/G10
 * 16h-17h: disponível
-* 18h30-19h30: disponível
+* 18h30-19h30: LI51N/G12
 * 19h30-20h30: 39615
