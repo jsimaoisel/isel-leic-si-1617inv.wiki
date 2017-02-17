@@ -9,7 +9,7 @@ Substituir "disponível" pelo número do grupo, ex: G27.
 * 17h-18h: LI51N/G17
 
 ## Terça, 21/Fev
-* 10h-11h: disponível
+* 10h-11h: LI51D/G2
 * 11h-12h: LI51D/G7
 * 15h-16h: LI51D/G10
 * 16h-17h: LI51D/G05
