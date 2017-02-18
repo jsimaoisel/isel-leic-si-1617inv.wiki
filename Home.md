@@ -3,7 +3,7 @@
 Substituir "disponível" pelo número do grupo, ex: G27.
 
 ## Segunda, 20/Fev
-* 14h-15h: 38511
+* 14h-15h: LI51D/G1
 * 15h-16h: LI51N/G13
 * 16h-17h: LI51D/G14
 * 17h-18h: LI51N/G17
