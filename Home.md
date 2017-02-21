@@ -20,6 +20,7 @@ a definir - LI51D/G1
 * 19h30-20h30: LI51N/G10
 
 ## Quarta, 22/Fev
+* 15h-16h: LI51N/G01
 * 16h-17h: LI51D/G12
 * 17h-18h: LI51D/G16
 * 18h30-19h30: LI51D/G03
